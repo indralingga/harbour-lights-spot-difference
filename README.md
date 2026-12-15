@@ -1,8 +1,8 @@
 # Harbour Lights — Spot the Difference
 
 [![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/tunggaltours-pixel/harbour-lights-spot-difference/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/tunggaltours-pixel/harbour-lights-spot-difference/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/indralingga/harbour-lights-spot-difference/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/indralingga/harbour-lights-spot-difference/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
 
 An original spot-the-difference game built for the
 [make.fun "Make the best spot the difference game" bounty](https://make.fun/c/best-spot-the-difference-game-20261215-0400).
